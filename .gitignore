@@ -1,0 +1,13 @@
+# Mac files
+.DS_Store
+
+# Maven target directory
+target/
+
+# Logs
+*.log
+
+# IDE
+.idea/
+*.iml
+
